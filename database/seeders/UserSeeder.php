@@ -20,7 +20,7 @@ class UserSeeder extends Seeder
         app()[\Spatie\Permission\PermissionRegistrar::class]->forgetCachedPermissions();
         $user = User::create([
             'fullname' => 'Super Admin', 
-            'email' => 'admin@admin.com',
+            'email' => 'yanto.ry1@gmail.com',
             'password' => bcrypt('admin'),
             'email_verified_at' => date('Y-m-d H:i:s'),
             'role'=>$roleName
